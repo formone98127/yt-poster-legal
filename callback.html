@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Authorisation complete</title>
+<style>
+body{max-width:640px;margin:60px auto;padding:0 24px;font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#111}
+h1{font-size:22px} code{display:block;word-break:break-all;background:#0f172a;color:#7ee787;
+padding:16px;border-radius:10px;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;margin:16px 0}
+button{font:16px system-ui;padding:12px 20px;border:0;border-radius:10px;background:#2563eb;color:#fff;cursor:pointer}
+.err{color:#b91c1c} .muted{color:#666;font-size:14px}
+</style></head><body>
+<h1 id="title">Authorisation complete</h1>
+<p class="muted">Copy the code below and send it back. It is valid for one hour and can be used once.</p>
+<code id="out">…</code>
+<button onclick="navigator.clipboard.writeText(document.getElementById('out').textContent.trim());this.textContent='Copied'">Copy code</button>
+
+<script>
+const p = new URLSearchParams(location.search);
+const code = p.get('code') || p.get('access_token');
+const err = p.get('error_description') || p.get('error');
+if (err) {
+  document.getElementById('title').textContent = 'Authorisation failed';
+  document.getElementById('out').className = 'err';
+  document.getElementById('out').textContent = err;
+} else if (code) {
+  document.getElementById('out').textContent = code;
+} else {
+  document.getElementById('out').textContent = '(no code in URL — paste the full address bar contents instead)';
+}
+</script>
+</body></html>
