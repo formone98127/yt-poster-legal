@@ -1,1 +1,70 @@
-<!doctype html><meta charset="utf-8"><title>dr.hkdse Publisher</title><body style="font:16px system-ui;max-width:640px;margin:60px auto;padding:0 20px"><h1>dr.hkdse Publisher</h1><p>Single-user YouTube publishing tool.</p><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dr.hkdse Publisher — YouTube publishing tool</title>
+<meta name="description" content="dr.hkdse Publisher is a private, single-user desktop tool that uploads the operator's own videos to their own YouTube channel using the YouTube Data API v3.">
+<style>
+body{max-width:860px;margin:0 auto;padding:48px 24px;font:16px/1.7 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#1c1c1c;background:#fff}
+h1{font-size:30px;margin:0 0 8px} h2{font-size:20px;margin-top:36px}
+.badge{display:inline-block;background:#eef4ff;color:#1d4ed8;border-radius:999px;padding:4px 14px;font-size:13px;font-weight:600}
+ul{padding-left:22px} li{margin:6px 0}
+a{color:#1d4ed8}
+.box{background:#f6f8fb;border-radius:12px;padding:18px 22px;margin:24px 0}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid #e5e7eb;color:#555;font-size:14px}
+</style>
+</head>
+<body>
+
+<span class="badge">Private single-user tool</span>
+<h1>dr.hkdse Publisher</h1>
+
+<p><strong>dr.hkdse Publisher</strong> is a private content-publishing tool operated by a single
+individual creator based in Hong Kong. It exists for one purpose: to upload videos that the
+operator has produced themselves to the operator's own YouTube channel, using the official
+YouTube Data API v3.</p>
+
+<h2>What this application does</h2>
+<ul>
+  <li>Authenticates with the operator's own Google account through OAuth&nbsp;2.0.</li>
+  <li>Uploads video files created by the operator to the operator's own YouTube channel
+      (title, description, tags and privacy status are set at upload time).</li>
+  <li>Confirms the target channel and the result of each upload using read-only channel
+      information.</li>
+</ul>
+
+<h2>What this application does <em>not</em> do</h2>
+<ul>
+  <li>It is not a public service — it has no sign-up, no other users, and is not distributed.</li>
+  <li>It never reads, modifies or deletes other channels' content.</li>
+  <li>It never sells, shares or analyses Google user data. Nothing is sent to any server other
+      than Google's own APIs.</li>
+  <li>It is not directed at children and processes no data about them.</li>
+</ul>
+
+<h2>Google user data</h2>
+<p>The application requests only two scopes:</p>
+<ul>
+  <li><code>https://www.googleapis.com/auth/youtube.upload</code> — publish the operator's own videos.</li>
+  <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — confirm the channel and upload result.</li>
+</ul>
+<p>OAuth tokens are stored in a single local file on the operator's own computer
+(<code>yt_token.json</code>, permissions 600). Access can be revoked at any time from
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<div class="box">
+  <strong>Data handling in one sentence:</strong> the operator's videos travel from the
+  operator's computer directly to Google's servers; credentials stay on the operator's computer;
+  no third party ever receives anything.
+</div>
+
+<p>Full details: <a href="privacy.html">Privacy Policy</a> ·
+<a href="terms.html">Terms of Service</a></p>
+
+<h2>Contact</h2>
+<p>formone98127@gmail.com</p>
+
+<footer>© dr.hkdse Publisher · Hong Kong</footer>
+</body>
+</html>
